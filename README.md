@@ -1,4 +1,4 @@
-# 🏛️ ReWe Meisterwerk — Hotel & Bistro Bergmannhof e.K. (DATEV SKR 70)
+# 🏛️ ReWe Trainer — Hotel & Bistro Bergmannhof e.K. (DATEV SKR 70)
 
 Eigenständiges, 100 % offlinefähiges GitHub-Pages-Repository für den kompletten Rechnungswesen- & Controlling-Kreislauf (nur eine einzige `index.html`, keine externen `.js`- oder `.css`-Dateien!).
 
