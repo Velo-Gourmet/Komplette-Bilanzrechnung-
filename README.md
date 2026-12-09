@@ -1,18 +1,19 @@
 # 🏛️ ReWe Meisterwerk — Hotel & Bistro Bergmannhof e.K. (DATEV SKR 70)
 
-Eigenständiges, 100 % offlinefähiges GitHub-Pages-Repository für den kompletten Rechnungswesen- & Controlling-Kreislauf (ohne externe `.js`- oder `.css`-Dateien — nur `index.html`!).
+Eigenständiges, 100 % offlinefähiges GitHub-Pages-Repository für den kompletten Rechnungswesen- & Controlling-Kreislauf (nur eine einzige `index.html`, keine externen `.js`- oder `.css`-Dateien!).
 
 ## Enthaltene 8 Etappen (durchgängig vernetzt)
-1. **Eröffnungsbilanz (EBK / Vorjahr 01.01.):** 600.000 € Ausgangsbilanz nach DATEV SKR 70 mit allen 9 Vorjahres-Benchmark-Kennzahlen.
-2. **Anschaffungskosten (§ 255 HGB) & Multi-Anlagen-AfA:** Interaktive AK-Kalkulation (Listenpreis, Rabatt, Skonto, Überführung, Montage vs. nicht aktivierbare Schulung) + 4-Anlagen-AfA-Rechner (Anderskosten, kürzere ND, unterjähriger Kauf 6/12, steuerlich voll abgeschriebene Altanlage als Zusatzkosten) inkl. Mehrjahres-Vorschau.
-3. **40 klausurharte Geschäftsvorfälle im DATEV SKR 70 (6 Blöcke):** Mit tastatur-durchsuchbarer SKR-70-Combobox (führende Ziffer `0`–`7`, Synonyme, Pfeiltasten + `Enter`), **`💡`-Hinweis-Kästchen an jeder einzelnen Eingabezeile**, Skonto/Rabatten, noch nicht fälliger USt (`3816` → `3806`), Reisebüro-Vouchern & Provisionen (`6771`, `6773`, `5180`), Bruttolohn/SV/LSt, stiller Beteiligung, ARAP/PRAP sowie kurz- und langfristigen Rückstellungen (`3000`/`3020`/`3070` & Auflösung `5700`).
-4. **Zufällige Inventur & Lagerkennzahlen:** Würfel-Generator für Stichtags-, Quartals- (`÷ 5`), Monats-/permanente (`÷ 13`) und vorverlegte Inventur (`30.11.` + Dezember-Fortschreibung) mit allen Lagerkennzahlen (WE, Ø LB, LUH, Lagerdauer, Lagerzinssatz, Lagerzinsen, WEQ) für Food & Beverage.
-5. **Live-T-Konten, GuV & SBK im Vorjahresvergleich:** Automatische Verbuchung aller 40 Fälle (umschaltbar zwischen eigenen Buchungen und Musterlösung + Umschalter *atypisch vs. typisch stille Beteiligung*).
-6. **KLR-Brücke (Ergebnistabelle GE / NE / KK / BE):** Mit fixierten Spaltenköpfen, `💡`-Hinweisen, Einzelzeilen-Prüfung (`Enter`) und Pflicht-Probe `NE + KK + BE = GE`.
-7. **Kennzahlen-Cockpit (14 Bilanz-/Rentabilitätskennzahlen), Leverage-Simulator & Cashflow:** Selbstrechnen gegen Vorjahr mit Ampel & `💡`-Formelhinweisen, Schieberegler-Leverage-Simulator sowie indirekte Cashflow-Werkstatt.
-8. **Aktien-Opportunitätskosten & Controlling-Kreislauf:** Vergleich von Betrieb vs. Welt-Aktien-ETF + Angestelltengehalt (*Economic Profit*) sowie Soll-Ist-Abweichungsanalyse.
-
-## In 30 Sekunden als eigenes GitHub-Repository live schalten
-1. Neues **Public Repository** auf GitHub anlegen (z. B. `rewe-meisterwerk-skr70`).
-2. `ReWe_Meisterwerk_SKR70_GitHub.zip` entpacken und **`index.html`** (+ optional `README.md`) direkt ins Hauptverzeichnis (Root) hochladen.
-3. Unter **Settings → Pages → Branch `main` / `/ (root)`** speichern — fertig!
+1. **Eröffnungsbilanz (EBK / Vorjahr 01.01.):** 600.000 € Ausgangsbilanz nach DATEV SKR 70 mit allen 9 Vorjahres-Kennzahlen.
+2. **Anschaffungskosten (§ 255 HGB) & Vollständige AfA-Werkstatt (2A–2D):**
+   - **2A:** AK-Kalkulation für den Elektro-Kühl-LKW (**48.000 €** auf `0550`, Fahrerschulung 900 € → `6218`).
+   - **2B:** 7 Praxisfälle zu allen gelernten AfA-Herangehensweisen (Linear unterjährig + 1 € EW, Degressiv 30 %, Gemischt/Wechsel § 7 Abs. 3, Leistungs-AfA, GWG Sofort vs. Pool, 40 % Sonder-AfA § 7g, Außerplanmäßige AfA).
+   - **2C:** Großer LKW-Direktvergleich aller 4 planmäßigen AfA-Arten nebeneinander über alle Nutzungsjahre (3 Presets + 🎲 Zufalls-LKW).
+   - **2D:** KLR-Brücke (bilanzielle vs. kalkulatorische AfA aller 4 Betriebsanlagen → `7320` vs. `6980/6990`).
+3. **40 klausurharte Geschäftsvorfälle im DATEV SKR 70 (6 Blöcke — erhöhter Schwierigkeitsgrad):**
+   - Je Buchungssatz ist standardmäßig **nur 1 Zeile auf Soll und 1 Zeile auf Haben** vorgegeben (ohne Hinweis auf die erwartete Kontenanzahl!). Weitere Konten (z. B. USt/VSt, Skonto, zusammengesetzte Buchungen) werden selbst über **`+ Zeile`** ergänzt.
+   - Durchsuchbare SKR-70-Combobox + `💡`-Hinweise an jeder Zeile.
+4. **Zufällige Inventur & Lagerkennzahlen:** 4 Inventurverfahren würfelbar (Stichtag, Quartal ÷ 5, Monat ÷ 13, Vorverlegt 30.11.) für Food & Beverage.
+5. **Live-T-Konten, GuV & SBK im Vorjahresvergleich:** Inkl. Umschalter *atypisch vs. typisch stille Beteiligung*.
+6. **KLR-Ergebnistabelle (GE / NE / KK / BE):** Mit Sticky-Spaltenköpfen, Einzelzeilen-Prüfung & Pflicht-Probe.
+7. **Kennzahlen-Cockpit (14 Kennzahlen), Leverage-Simulator & indirekter Cashflow.**
+8. **Aktien-Opportunitätskosten (MSCI World ETF vs. Betrieb) & Controlling-Abweichungsanalyse.**
